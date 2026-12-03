@@ -101,8 +101,8 @@ export default function Metas({ code, goals, profile, onSaved }) {
     <>
       <h1 className="page-title">Suas metas</h1>
       {!goals && <div className="welcome"><b>Bem-vindo ao Marombinhas!</b>Defina suas metas diárias para começar: deixe a IA sugerir pelo seu estilo de vida no card abaixo ou digite os valores você mesmo.</div>}
-      <section className="card ai-card">
-        <div className="ai-head"><span className="ai-badge"><Icon name="sparkle" size={18} /></span><div><h3>Metas com IA</h3><p className="small">Conte sobre você com as suas palavras e a IA calcula e marca as metas que combinam com a sua rotina.</p></div></div>
+      <details className="card ai-card" open={!goals}>
+        <summary className="ai-sum"><div className="ai-head"><span className="ai-badge"><Icon name="sparkle" size={18} /></span><div><h3>Metas com IA</h3><p className="small">Conte sobre você com as suas palavras e a IA calcula e marca as metas que combinam com a sua rotina.</p></div></div></summary>
         <ol className="ai-steps">
           <li><b>1</b><span>Gasto em repouso <small>pela fórmula, com seu peso, altura e idade</small></span></li>
           <li><b>2</b><span>Gasto do seu dia <small>a IA lê a sua rotina e os seus treinos</small></span></li>
@@ -156,7 +156,7 @@ export default function Metas({ code, goals, profile, onSaved }) {
           )}
         </div>
         <p className="small" style={{ marginTop: 12 }}>“Calcular” usa a fórmula de Mifflin-St Jeor; a IA também considera o seu estilo de vida. Ambas são estimativas e não substituem a orientação de um nutricionista.</p>
-      </section>
+      </details>
       <section className="card">
         <div className="goals-grid">
           <label className="field wide"><span>Calorias por dia</span>

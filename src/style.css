@@ -520,3 +520,7 @@ textarea.t-input { resize: vertical; line-height: 1.4; }
 .ai-calc { list-style: none; margin: 8px 0 4px; padding: 0; display: grid; }
 .ai-calc li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
 .ai-calc li.total { border-bottom: 0; font-size: 1.05rem; color: var(--accent); }
+.ai-card > summary.ai-sum { list-style: none; cursor: pointer; margin: 0; }
+.ai-card > summary.ai-sum .ai-head { margin-bottom: 0; }
+.ai-card[open] > summary.ai-sum .ai-head { margin-bottom: 10px; }
+.ai-head p { font: 500 .85rem var(--font-body); }
